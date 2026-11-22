@@ -8,6 +8,12 @@ Die Steuerung läuft auf deinem eigenen Linux-Mini-PC oder einem geeigneten Rasp
 
 **[Neueste Version herunterladen](https://github.com/Masterzzz2/vista-energy-releases/releases/latest)** · [Website](https://vista-pv.com) · [Anleitung](https://vista-pv.com/anleitung) · [Häufige Fragen](https://vista-pv.com/faq) · [Hardware](https://vista-pv.com/hardware)
 
+## Ein Blick in die Software
+
+![VistaEnergy: Übersicht mit Live-Energiefluss, Hausakku, Wallbox und Tagesplan](docs/images/vistaenergy-dashboard.png)
+
+*Aktuelle Oberfläche mit Beispieldaten. Die angezeigten Messwerte und Kosten stammen nicht aus einer privaten Anlage.*
+
 ---
 
 ## Was kann VistaEnergy?
@@ -136,4 +142,5 @@ VistaEnergy läuft auf deinem eigenen Rechner. Einstellungen und Zugangsdaten we
 - **Kontakt:** [info@vista-pv.com](mailto:info@vista-pv.com)
 
 Dieses Repository dient der Veröffentlichung von Downloads und Versionshinweisen. VistaEnergy ist proprietäre Software; es gelten die Lizenzbedingungen des jeweiligen Installationspakets.
+
 
